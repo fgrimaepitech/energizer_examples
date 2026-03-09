@@ -18,3 +18,9 @@ pip install -r requirements.txt
 ## Examples
 
 ### Autoencoder
+
+Autoencoder example on MNIST dataset.
+
+Readme for more information: [README.md](autoencoder_mnist/README.md)
+
+![Reconstruction](autoencoder_mnist/reconstruction.png)

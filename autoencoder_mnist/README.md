@@ -4,6 +4,10 @@ This example demonstrates how to build and train a simple Multi-Layer Perceptron
 
 The script fetches the MNIST dataset using `scikit-learn`, builds an encoder and a decoder with `energizer.Sequential`, and trains the model to reconstruct the numbers using `energizer.MSELoss`.
 
+## Results
+
+![Reconstruction](reconstruction.png)
+
 ## Requirements
 Ensure you have installed the required packages:
 
